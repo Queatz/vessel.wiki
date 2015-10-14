@@ -17,8 +17,6 @@ vec2 [
 ```
 
 ### Matrix
-
-### Vector
 ```
 mat2x2 [
   :a vec2
