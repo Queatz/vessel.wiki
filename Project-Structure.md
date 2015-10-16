@@ -77,8 +77,4 @@ This is a basic app entry point template.  Since scope lookup is allowed to fall
 system print 'hello'
 ```
 
-`system` would not be found in the file and would be looked up using the following precedence:
-
-1. File or folder called `system` in the same folder
-2. File or folder called `system` in the system vessel include path
-3. Package from the Vessel CDN called `system` (which would then be cached locally)
+`system` would not be found in the file and would be looked up using the [Scope Waterfall](Scope-Waterfall):
