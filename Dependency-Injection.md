@@ -1,7 +1,6 @@
 ## Injection Context
 
-Vessel supports two types of injections: Runtime (dynamic) and Compiletime (static).
-
+Vessel supports two types of injections: Object injections (dynamic runtime) and Scope injections (static compiletime).
 
 It's usually useful to set up an injection context first, which can simply be a file.
 
@@ -10,7 +9,7 @@ It's usually useful to set up an injection context first, which can simply be a 
 service: MyService[]
 ```
 
-## Runtime (Dynamic)
+## Object Injection (Dynamic)
 
 ```
 Controller [
@@ -25,7 +24,7 @@ Controller[ProdContext.service] run
 
 ```
 
-## Compiletime (Static)
+## Scope Injection (Static)
 
 ```
 Controller {
