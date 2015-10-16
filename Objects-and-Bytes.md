@@ -5,10 +5,10 @@ Objects are built in the traditional fashion where their members map  1-to-1 in 
 Take the following example:
 
 ```
-Vec2 {
+Vec2 [
     x Double
     y Double
-}
+]
 ```
 
 By default, all objects are represented as pointers.  This means that this bytecode represents two pointers.
@@ -16,10 +16,10 @@ By default, all objects are represented as pointers.  This means that this bytec
 If you wanted to implant these `Double`s into the `Vec2`s bytecode, you'd use the following syntax:
 
 ```
-Vec2 {
+Vec2 [
     :x Double
     :y Double
-}
+]
 ```
 
 Here, `Vec2` will be represented as two `Double`s in the bytecode.
@@ -29,9 +29,9 @@ Here, `Vec2` will be represented as two `Double`s in the bytecode.
 When you extend other classes, the bytecode from your new class is simply appended after the superclass's bytecode:
 
 ```
-NamedVec2 Vec2 {
+NamedVec2 Vec2 [
     name String
-}
+]
 ```
 
 `NamedVec2`'s bytecode is now two doubles and a pointer to a string.
@@ -41,9 +41,9 @@ NamedVec2 Vec2 {
 You sometimes want to use an array of types to represent data.  If you were to make a `Vec8` it would not be practical to name each double independently.
 
 ```
-Vec8 {
+Vec8 [
     :values Double 6
-}
+]
 ```
 
 You could then access these by calling the instantiated objected:
