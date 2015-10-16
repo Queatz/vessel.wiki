@@ -13,7 +13,7 @@ Vec2 [
 
 By default, all objects are represented as pointers.  This means that this bytecode represents two pointers.
 
-If you wanted to implant these `Double`s into the `Vec2`s bytecode, you'd use the following syntax:
+If you wanted to embed these `Double`s into the `Vec2`s bytecode, you'd use the following syntax:
 
 ```
 Vec2 [
