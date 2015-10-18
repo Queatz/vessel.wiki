@@ -50,12 +50,12 @@ You sometimes want to use an array of types to represent data.  If you were to m
 
 ```
 Vec8 [
-    :values Double 6
+    :values Double 8
 ]
 ```
 
 You could then access these by calling the instantiated objected:
 
 ```
-Vec8[] 6 # The 6th double
+Vec8[].values 6 # The 6th double
 ```
