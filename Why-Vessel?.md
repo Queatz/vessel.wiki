@@ -2,7 +2,7 @@ Let's compare Vessel against some of the existing the options we have today.
 
 Consider the following example where two API endpoints either add or subtract from two query parameters, a and b.
 
-Java / Jersey
+**Java / Jersey**
 ```java
 import javax.ws.rs.*;
 
@@ -20,7 +20,7 @@ public class Endpoints {
 }
 ```
 
-Python / Flask
+**Python / Flask**
 ```python
 from flask_restful import reqparse, Resource
 
@@ -41,7 +41,7 @@ class SubtractEndpoint(Resource):
         return return int(args['a']) - int(args['b'])
 ```
 
-Vessel / Jersey
+**Vessel / Jersey**
 ```javascript
 :javax.ws.rs.*
 
@@ -61,7 +61,7 @@ Endpoints Get {
 }
 ```
 
-Or...
+**Or...**
 ```javascript
 :javax.ws.rs.*
 
@@ -73,13 +73,13 @@ Endpoints Get {
 }
 ```
 
-Or...
+**Or...**
 ```javascript
 :javax.ws.rs.*, Endpoints Get { MathArgs [a QueryParam['a'] Integer, b QueryParam['b'] Integer]
 add Path['/add'] MathArgs { ..a + ..b }, subtract Path['/subtract'] MathArgs { ..a - ..b } }
 ```
 
-Or...
+**Or...**
 ```javascript
 :javax.ws.rs.*,Q:QueryParam,E Get{A [a Q['a']Integer,b Q['b']Integer]
 add Path['/add']A{..a + ..b},subtract Path['/subtract']A{..a - ..b}}
