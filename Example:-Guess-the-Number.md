@@ -1,4 +1,4 @@
-```
+```javascript
 Guess {
     main {
         guesses: 0
