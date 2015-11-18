@@ -15,10 +15,7 @@ Html [
                 click: :app.js.greet
             ]
 
-            Button [
-                type: 'submit'
-                value: 'Greet me!'
-            ]
+            Button [value: 'Greet me!']
         ]
     ]
 ]
