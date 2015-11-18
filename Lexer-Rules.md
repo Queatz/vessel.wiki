@@ -26,9 +26,15 @@
 
 Surrounding whitespace ignored.
 
+* `{} named` Call `named` of `{}`.
+* `named {}` Make a reference called `named` to `{}`.
+
 ### [ ]
 
 Surrounding whitespace ignored.
+
+* `[] named` Call `named` of `[]`.
+* `named []` A class called `named`.
 
 ### ( )
 
