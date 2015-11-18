@@ -81,6 +81,6 @@ add Path['/add'] MathArgs { ..a + ..b }, subtract Path['/subtract'] MathArgs { .
 
 **Or...**
 ```javascript
-:javax.ws.rs.*,Q:QueryParam,E Get{A [a Q['a']Integer,b Q['b']Integer]
+:javax.ws.rs.*,Q QueryParam,E Get{A [a Q['a']Integer,b Q['b']Integer]
 add Path['/add']A{..a + ..b},subtract Path['/subtract']A{..a - ..b}}
 ```
