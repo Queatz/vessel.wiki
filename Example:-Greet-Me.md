@@ -1,3 +1,5 @@
+A simple web form that allows the user to input their name and click a button to be greeted with an alert.
+
 **index.html.v**
 ```javascript
 Html [
